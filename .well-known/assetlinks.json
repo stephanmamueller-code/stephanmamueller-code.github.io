@@ -8,5 +8,15 @@
         "1B:B7:D1:E7:56:36:AD:CC:15:CA:6B:A2:88:10:9B:06:28:89:4F:4B:45:4E:0D:7A:E3:C1:69:37:6B:D8:50:06"
       ]
     }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "de.stephan.kalenderlife",
+      "sha256_cert_fingerprints": [
+        "F4:10:1C:78:0E:1B:B5:DF:58:09:82:E7:B4:88:3B:64:BC:86:0D:E8:3D:5E:AC:DE:D2:A1:F9:17:B9:B6:00:9B"
+      ]
+    }
   }
 ]
